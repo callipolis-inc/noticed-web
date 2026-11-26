@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { X, CheckCircle2, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { APPLE_APP_STORE_URL } from "@/lib/constants";
 
 interface WaitlistModalProps {
   isOpen: boolean;
@@ -90,13 +91,22 @@ export function WaitlistModal({
               <div>
                 <div className="mb-6">
                   <p className="text-[10px] tracking-[0.25em] uppercase text-white/50 font-mono mb-1.5">
-                    Private Beta Edition
+                    Android Early Access &bull; iOS Live Now
                   </p>
                   <h3 className="font-[family-name:var(--font-cormorant)] text-3xl font-normal tracking-wide text-white">
                     Begin Your Archive
                   </h3>
                   <p className="mt-2 text-xs sm:text-sm text-white/80 leading-relaxed font-light font-[family-name:var(--font-cormorant)]">
-                    Join the private literary circle. Experience the analog darkroom, luxury folio manuscripts, and calm digital journaling before public release.
+                    Noticed is live on the{" "}
+                    <a
+                      href={APPLE_APP_STORE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-white underline underline-offset-4 hover:text-amber-200"
+                    >
+                      Apple App Store
+                    </a>
+                    . Reserve your email below for Android early access notifications.
                   </p>
                 </div>
 
@@ -137,7 +147,7 @@ export function WaitlistModal({
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="author@noticedapp.com"
+                      placeholder="you@example.com"
                       className="w-full rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs text-white placeholder-white/30 focus:border-white/40 focus:outline-none transition-all"
                     />
                   </div>

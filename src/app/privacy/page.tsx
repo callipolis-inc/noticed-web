@@ -227,7 +227,7 @@ export default function PrivacyPage() {
           <div className="text-xs sm:text-sm font-mono text-white/75 space-y-1 pt-2">
             <div>Callipolis Inc. · Publisher of Noticed</div>
             <div>Inquiries: <a href="mailto:sidenotes.inc@gmail.com?subject=[Noticed%20Privacy]%20Inquiry" className="text-white underline decoration-white/30 hover:decoration-white">sidenotes.inc@gmail.com</a></div>
-            <div>Website: <a href="https://noticed-web.callipolis-inc.workers.dev" className="text-white underline decoration-white/30 hover:decoration-white">Noticed website</a></div>
+            <div>Website: <a href="https://noticed-web.callipolis-inc.workers.dev" className="text-white underline decoration-white/30 hover:decoration-white">https://noticed-web.callipolis-inc.workers.dev</a></div>
           </div>
         </section>
       </article>

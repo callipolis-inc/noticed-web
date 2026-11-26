@@ -3,12 +3,11 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence, useScroll } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { WaitlistModal } from "./WaitlistModal";
+import { APPLE_APP_STORE_URL } from "@/lib/constants";
 
 export function LiquidNavbar() {
   const { scrollY } = useScroll();
   const [visible, setVisible] = useState(false);
-  const [modalOpen, setModalOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = (latest: number) => {
@@ -85,24 +84,20 @@ export function LiquidNavbar() {
                 </button>
               </div>
 
-              {/* Right: Poetic CTA Button */}
-              <button
-                onClick={() => setModalOpen(true)}
+              {/* Right: App Store CTA Link */}
+              <a
+                href={APPLE_APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-full bg-white text-stone-950 font-mono text-[9px] sm:text-[10px] tracking-widest uppercase hover:bg-stone-200 transition-all cursor-pointer shadow-md"
               >
-                <span>Get Early</span>
+                <span>App Store</span>
                 <ArrowUpRight size={11} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-              </button>
+              </a>
             </nav>
           </motion.header>
         )}
       </AnimatePresence>
-
-      <WaitlistModal
-        isOpen={modalOpen}
-        onClose={() => setModalOpen(false)}
-        defaultStore="apple"
-      />
     </>
   );
 }

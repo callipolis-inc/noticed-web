@@ -1,12 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { WaitlistModal } from "./WaitlistModal";
+import { APPLE_APP_STORE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 export function FooterSection() {
-  const [modalOpen, setModalOpen] = useState(false);
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -113,12 +112,21 @@ export function FooterSection() {
               ACCOUNT DELETION
             </a>
 
-            <button
-              onClick={() => setModalOpen(true)}
-              className="text-white/70 hover:text-white transition-colors duration-200 cursor-pointer"
+            <a
+              href={APPLE_APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/70 hover:text-white transition-colors duration-200"
             >
-              TESTFLIGHT BETA
-            </button>
+              APP STORE
+            </a>
+
+            <a
+              href={`mailto:${SUPPORT_EMAIL}?subject=[Noticed%20Support]`}
+              className="text-white/70 hover:text-white transition-colors duration-200"
+            >
+              SUPPORT
+            </a>
 
             <button
               onClick={scrollToTop}
@@ -130,13 +138,6 @@ export function FooterSection() {
         </motion.div>
 
       </div>
-
-      {/* TestFlight Access Modal */}
-      <WaitlistModal
-        isOpen={modalOpen}
-        onClose={() => setModalOpen(false)}
-        defaultStore="apple"
-      />
     </footer>
   );
 }

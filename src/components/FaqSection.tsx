@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, ArrowUpRight } from "lucide-react";
-import { WaitlistModal } from "./WaitlistModal";
 
 interface FaqItem {
   question: string;
@@ -32,15 +31,14 @@ const FAQS: FaqItem[] = [
       "When you import a photograph, you can apply authentic 35mm film emulsions—including Kodak Tri-X silver halide monochrome, Cinestill 800T tungsten halation, and Portra 160. Each photo is mounted with clean archival borders and Courier typewriter captions containing date and location coordinates.",
   },
   {
-    question: "How can I participate in the Private Beta?",
+    question: "Where can I download Noticed?",
     answer:
-      "We are currently welcoming initial circle admissions for iOS TestFlight and Android preview. Simply submit your email through the reservation modal to receive a sequential admission token as upcoming batches are issued.",
+      "Noticed is live today on the Apple App Store for iPhone and iPad. Android preview notifications are open below if you want an invite when Google Play launches.",
   },
 ];
 
 export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
-  const [modalOpen, setModalOpen] = useState(false);
   const [emailInput, setEmailInput] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
@@ -173,16 +171,6 @@ export function FaqSection() {
           )}
         </div>
       </motion.div>
-
-
-
-      {/* Waitlist Modal */}
-      <WaitlistModal
-        isOpen={modalOpen}
-        onClose={() => setModalOpen(false)}
-        defaultStore="apple"
-      />
-
     </section>
   );
 }

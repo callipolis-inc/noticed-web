@@ -157,7 +157,7 @@ export default function TermsPage() {
           <div className="text-xs sm:text-sm font-mono text-white/75 space-y-1 pt-1">
             <div>Callipolis Inc. · Legal Counsel</div>
             <div>Inquiries: <a href="mailto:sidenotes.inc@gmail.com?subject=[Noticed%20Legal]%20Inquiry" className="text-white underline decoration-white/30 hover:decoration-white">sidenotes.inc@gmail.com</a></div>
-            <div>Website: <a href="https://noticed.app" className="text-white underline decoration-white/30 hover:decoration-white">noticed.app</a></div>
+            <div>Website: <a href="https://noticed-web.callipolis-inc.workers.dev" className="text-white underline decoration-white/30 hover:decoration-white">https://noticed-web.callipolis-inc.workers.dev</a></div>
           </div>
         </section>
       </article>
