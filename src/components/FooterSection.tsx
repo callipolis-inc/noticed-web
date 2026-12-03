@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { APPLE_APP_STORE_URL, SUPPORT_EMAIL } from "@/lib/constants";
+import { APPLE_APP_STORE_URL, INSTAGRAM_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 export function FooterSection() {
 
@@ -119,6 +119,15 @@ export function FooterSection() {
               className="text-white/70 hover:text-white transition-colors duration-200"
             >
               APP STORE
+            </a>
+
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/70 hover:text-white transition-colors duration-200"
+            >
+              INSTAGRAM
             </a>
 
             <a
